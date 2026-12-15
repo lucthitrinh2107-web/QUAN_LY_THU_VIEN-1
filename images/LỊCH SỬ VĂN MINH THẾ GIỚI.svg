@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="240" viewBox="0 0 180 240">
+  <rect width="180" height="240" rx="10" fill="#f4ead7"/>
+  <rect x="14" y="14" width="152" height="212" rx="7" fill="#8d6e3b"/>
+  <rect x="24" y="24" width="132" height="192" rx="5" fill="#fffaf0"/>
+  <circle cx="90" cy="82" r="42" fill="#d9c08a"/>
+  <circle cx="90" cy="82" r="31" fill="#6a4d26"/>
+  <path d="M58 82h64M90 50v64M68 60l44 44M112 60l-44 44" stroke="#f0d9a4" stroke-width="5"/>
+  <text x="90" y="158" text-anchor="middle" fill="#5f4727" font-family="Arial" font-size="15" font-weight="bold">LICH SU VAN MINH</text>
+  <text x="90" y="181" text-anchor="middle" fill="#5f4727" font-family="Arial" font-size="15" font-weight="bold">THE GIOI</text>
+  <rect x="48" y="198" width="84" height="5" rx="2" fill="#b9a374"/>
+</svg>
